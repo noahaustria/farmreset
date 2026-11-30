@@ -1,0 +1,15 @@
+name: FarmReset
+version: 1.0.0
+main: de.recqu.farmreset.FarmResetPlugin
+api-version: '1.21'
+author: Noah Studios
+description: Setzt die Farmwelt jeden Freitag um 12 Uhr automatisch zurueck.
+commands:
+  resetfarm:
+    description: Setzt die Farmwelt sofort zurueck (nur OPs)
+    usage: /resetfarm
+    permission: farmreset.reset
+permissions:
+  farmreset.reset:
+    description: Erlaubt /resetfarm
+    default: op

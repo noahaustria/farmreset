@@ -1,0 +1,49 @@
+# ---------------------------------------------------------
+# FarmReset - Konfiguration
+# ---------------------------------------------------------
+
+# Name der Farmwelt (Ordnername im Serververzeichnis).
+# NICHT die Hauptwelt des Servers (level-name) verwenden!
+# Existiert die Welt nicht, wird sie vom Plugin automatisch erstellt.
+world: farmwelt
+
+# NORMAL, NETHER oder THE_END
+environment: NORMAL
+
+# Seed fuer die neue Welt. Leer = bei jedem Reset ein zufaelliger Seed.
+seed: ""
+
+generate-structures: true
+
+# Zeitplan (Standard: jeden Freitag um 12:00 Uhr deutscher Zeit)
+timezone: Europe/Berlin
+reset-day: FRIDAY        # MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY
+reset-time: "12:00"      # HH:mm (24 Stunden)
+
+# War der Server zur Reset-Zeit aus? Dann beim naechsten Start nachholen.
+catch-up-missed-reset: true
+
+# Wer wird beim Reset gekickt?
+#   ALL       = alle Spieler auf dem Server
+#   FARMWORLD = nur Spieler, die gerade in der Farmwelt sind
+kick-scope: ALL
+
+bossbar:
+  enabled: true
+
+# Konsolenbefehle, die nach jedem Reset ausgefuehrt werden ({world} = Weltname)
+# Beispiel:
+# after-reset-commands:
+#   - "worldborder set 3000"
+after-reset-commands: []
+
+# Texte im MiniMessage-Format. {time} wird automatisch ersetzt.
+messages:
+  kick: "<red>Farm wird zurückgesetzt, probiere es später erneut"
+  bossbar: "<gold>Farmwelt wird in <yellow>{time}</yellow> zurückgesetzt"
+  bossbar-resetting: "<red>Farmwelt wird gerade zurückgesetzt ..."
+  no-permission: "<red>Dazu hast du keine Berechtigung."
+  reset-started: "<green>Die Farmwelt wird jetzt zurückgesetzt ..."
+  reset-running: "<red>Die Farmwelt wird bereits zurückgesetzt."
+  reset-unavailable: "<red>Reset nicht möglich (Farmwelt = Hauptwelt oder ungültiger Weltname). Siehe Konsole."
+  farm-closed: "<red>Farm wird zurückgesetzt, probiere es später erneut"
