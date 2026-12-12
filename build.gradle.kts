@@ -2,7 +2,7 @@ plugins {
     java
 }
 
-group = "de.recqu"
+group = "ft.ndev.org"
 version = "1.0.0"
 
 repositories {
